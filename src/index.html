@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frost City</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@500;600&display=swap">
+<style>{{styles}}</style>
+</head>
+<body>
+<div id="app">
+ <div id="hud" hidden>
+  <div id="hurt"></div><div id="blast"></div>
+  <div id="tr"><button id="wpn" type="button" aria-label="Weapons"><img id="wicon" alt=""><span><b id="wammo"></b><small id="wname"></small></span></button><div id="money">$0</div><div id="stars"></div><div id="clockT"></div><div id="wxT"></div></div>
+  <div id="mapbox"><canvas id="map" width="360" height="360" aria-label="Radar, health and armour"></canvas></div>
+  <div id="area"></div>
+  <div id="prompt" hidden></div><div id="rob" hidden><span></span><i></i></div>
+  <div id="obj"></div>
+  <div id="speed" hidden><canvas id="gauge" width="240" height="240" aria-label="Speed"></canvas><div id="carName"></div></div>
+  <div id="cross"></div>
+  <div id="big" aria-live="polite"></div>
+  <div id="bubbles"></div>
+  <div id="touch" hidden><div id="stick"><div id="knob"></div></div><button id="tA"></button><button id="tB"></button><button id="tC"></button><button id="tD"></button><button id="tZ" hidden></button><button id="tPause">Menu</button></div>
+ </div>
+ <div id="menu" hidden>
+  <div id="side"><h1 id="brand"><span>Frost</span><span>City</span></h1><div id="tag">Winter never ends downtown.</div><div id="stat" hidden></div><nav id="nav"></nav><div id="foot"><span><kbd>WASD</kbd>Move</span><span><kbd>E</kbd>Use</span><span><kbd>Tab</kbd>Weapons</span><span><kbd>Esc</kbd>Menu</span></div></div>
+  <div id="page"><div id="sheet" hidden></div></div>
+ </div>
+  <div id="cine" hidden><div class="bar top"></div><div id="title"></div><div class="bar bot"><div id="who"></div><div id="line" aria-live="polite"></div></div><button id="skip" type="button">Skip scene</button></div>
+ <div id="shop" hidden></div>
+ <div id="wheel" hidden></div>
+ <div id="screen" hidden aria-live="polite"></div>
+ <div id="fade"></div>
+ <div id="load" role="status" aria-live="polite"><div class="ld"><div class="ldmark" aria-hidden="true"><svg viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20"/><path d="M19 8l5 4 5-4M19 40l5-4 5 4M9 20l6 0 2-6M39 28l-6 0-2 6M9 28l6 0 2 6M39 20l-6 0-2-6"/></g></svg></div><h1><span>Frost</span> <span>City</span></h1><div class="ldbar"><i></i></div><div class="ldmsg"><span>Salting the roads</span><span>Raising the skyline</span><span>Hanging the Christmas lights</span><span>Warming up the engines</span><span>Putting cops on the beat</span></div></div></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>{{bundle}}</script>
+</body>
+</html>
