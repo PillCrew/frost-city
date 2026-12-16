@@ -2,7 +2,28 @@
   "name": "frost-city",
   "version": "1.0.0",
   "private": true,
-  "description": "Open-world winter city game for the browser, built into a single HTML file.",
+  "description": "Open-world 3D crime game set in a snowed-in city: cars, police pursuits, gangs, shops and a story. Built with Three.js, runs in the browser and builds into a single HTML file.",
+  "keywords": [
+    "threejs",
+    "webgl",
+    "javascript",
+    "game",
+    "browser-game",
+    "3d-game",
+    "open-world",
+    "html5-game",
+    "game-development",
+    "procedural-generation"
+  ],
+  "author": "PillCrew",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PillCrew/frost-city.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PillCrew/frost-city/issues"
+  },
+  "homepage": "https://github.com/PillCrew/frost-city#readme",
   "scripts": {
     "build": "node scripts/build.js",
     "format": "prettier --write \"src/**/*.{js,css}\" \"scripts/**/*.js\""
